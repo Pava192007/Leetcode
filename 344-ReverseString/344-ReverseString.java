@@ -1,17 +1,14 @@
-// Last updated: 7/17/2026, 9:06:37 AM
-class Solution 
-{
-    public void reverseString(char[] s) 
-    {
-        int i = 0;
-        int j = s.length - 1;
-        while(i <= j)
-        {
-            char temp = s[i];
-            s[i] = s[j];
-            s[j] = temp;
-            i++;
-            j--;
-        }
-    }
-}
+// Last updated: 12/28/2026, 2:15:41 PM
+1class Solution {
+2    public void reverseString(char[] s) {
+3        int left = 0;
+4        int right = s.length - 1;
+5        while(left < right){
+6            char temp = s[left];
+7            s[left] = s[right];
+8            s[right] = temp;
+9            left++;
+10            right--;
+11        }
+12    }
+13}
